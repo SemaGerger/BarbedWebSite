@@ -1,0 +1,154 @@
+/* RESET */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO SLIDER */
+.heroSlider {
+  position: relative;
+  width: 100vw;
+  height: 100svh;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* DARK LEATHER VIGNETTE */
+.heroSlider::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(255,255,255,0.05),
+    rgba(0,0,0,0.45)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* SLIDER STRUCTURE */
+.sliderTrack {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+
+  padding: 14px;
+  box-sizing: border-box;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* STITCH EFFECT */
+.slide::after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+
+  border-radius: 12px;
+  border: 2px dashed rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* IMAGE */
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* OVERLAY */
+.sliderOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: clamp(16px, 4vw, 40px);
+}
+
+/* TEXT */
+.sliderOverlay h2 {
+  color: #ffffff;
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.sliderOverlay p {
+  color: #eaeaea;
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  max-width: 600px;
+  margin-bottom: 26px;
+}
+
+/* LEATHER BUTTON */
+.sliderBtn {
+  position: relative;
+  padding: 16px 46px;
+  border-radius: 999px;
+
+  background: linear-gradient(145deg, #6b4a2b, #4a2f1a);
+  color: #f2f2f2;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+
+  box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.45),
+    inset 0 2px 3px rgba(255, 255, 255, 0.15),
+    inset 0 -4px 6px rgba(0, 0, 0, 0.35);
+
+  overflow: hidden;
+  animation: leatherFloat 3.8s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* BUTTON STITCH */
+.sliderBtn::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border-radius: inherit;
+  border: 2px dashed rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+/* FLOAT ANIMATION */
+@keyframes leatherFloat {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.sliderBtn:hover {
+  animation-play-state: paused;
+  transform: translateY(-4px) scale(1.04);
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .sliderBtn {
+    animation: none;
+  }
+}

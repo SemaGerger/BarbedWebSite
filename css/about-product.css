@@ -1,0 +1,91 @@
+/* SECTION */
+.styleDefinition {
+
+  width: min(1200px, 92vw);
+  margin: 100px auto;
+  background-color: rgb(239, 245, 245);
+}
+
+/* HEADER */
+.styleHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.styleHeader h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  letter-spacing: 1px;
+}
+
+.styleHeader p {
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+/* GRID */
+.styleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+/* CARD */
+.styleCard {
+  cursor: pointer;
+}
+
+/* IMAGE WRAP */
+.styleImage {
+  position: relative;
+  aspect-ratio: 1 / 1.2;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+/* IMAGE */
+.styleImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* DARK GRADIENT */
+.styleImage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.15),
+    transparent
+  );
+}
+
+/* TEXT OVERLAY */
+.styleOverlay {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  z-index: 2;
+  color: #fff;
+}
+
+.styleOverlay h3 {
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.styleOverlay p {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  max-width: 200px;
+  line-height: 1.4;
+}
+
+/* HOVER EFFECT */
+.styleCard:hover img {
+  transform: scale(1.08);
+}

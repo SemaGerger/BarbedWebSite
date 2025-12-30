@@ -1,0 +1,148 @@
+/* =========================
+   RESET
+   ========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   BASE
+   ========================= */
+body {
+  font-family: "Georgia", serif;
+  background-color: #f4f5f2;
+  color: #1e1e1e;
+  line-height: 1.8;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================
+   PAGE LAYOUT
+   ========================= */
+.about-page {
+  width: min(1100px, 92vw);
+  margin: 80px auto 120px;
+}
+
+/* =========================
+   HERO
+   ========================= */
+.hero {
+  max-width: 720px;
+  margin-bottom: 120px;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 5vw, 3.6rem);
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
+/* =========================
+   STORY
+   ========================= */
+.story {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 72px;
+  align-items: center;
+  margin-bottom: 140px;
+}
+
+.story-text h2 {
+  font-size: 1.9rem;
+  margin-bottom: 32px;
+}
+
+.story-text p {
+  margin-bottom: 18px;
+  opacity: 0.85;
+}
+
+.story-image img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  box-shadow: 6px 6px 18px rgba(0, 0, 0, 0.25);
+  border-radius: 2px;
+}
+
+/* =========================
+   PRODUCTS
+   ========================= */
+.products {
+  max-width: 720px;
+}
+
+.products h2 {
+  font-size: 1.9rem;
+  margin-bottom: 32px;
+}
+
+.products p {
+  opacity: 0.85;
+}
+
+/* =========================
+   LINKS
+   ========================= */
+.product-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.product-links a {
+  padding: 14px 28px;
+  border: 1px solid #1e1e1e;
+  font-size: 0.85rem;
+  letter-spacing: 0.6px;
+  transition: all 0.25s ease;
+}
+
+.product-links a:hover {
+  background-color: #1e1e1e;
+  color: #f4f5f2;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer {
+  text-align: center;
+  padding-bottom: 80px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 900px) {
+  .story {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about-page {
+    margin-top: 60px;
+  }
+}

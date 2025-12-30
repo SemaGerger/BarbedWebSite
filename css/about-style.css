@@ -1,0 +1,78 @@
+/* HERO */
+.styleHero {
+  background: #f5f3ef;
+  padding: 80px 0;
+}
+
+.styleHeroInner {
+  width: min(1200px, 92vw);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.styleHeroText h1 {
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.styleHeroText p {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.75;
+  max-width: 520px;
+}
+
+.styleHeroImage img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.25);
+}
+
+/* PRODUCTS */
+.styleProducts {
+  padding: 80px 0;
+}
+
+.styleProducts h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.6rem;
+  letter-spacing: 0.8px;
+}
+
+.styleProductGrid {
+  width: min(1200px, 92vw);
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.styleProductCard {
+  text-decoration: none;
+  color: #111;
+}
+
+.styleProductCard img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  transition: transform .4s ease;
+}
+
+.styleProductCard:hover img {
+  transform: scale(1.05);
+}
+
+.styleProductCard span {
+  display: block;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}

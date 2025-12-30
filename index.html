@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THORNY HANDS CRAFT | Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- FULL SCREEN HERO SLIDER -->
+  <section class="heroSlider">
+
+    <div class="sliderTrack">
+      <div class="slide active">
+        <img src="https://r.resimlink.com/eE0D-jQy5.jpg" alt="Handmade Leather Necklace">
+      </div>
+
+      <div class="slide">
+        <img src="https://r.resimlink.com/SAtTKun.jpg" alt="bag">
+      </div>
+
+      <div class="slide">
+        <img src="https://r.resimlink.com/wzcfDS37l_GZ.jpeg" alt="Gothic Pendant">
+      </div>
+    </div>
+
+    <!-- OVERLAY CONTENT -->
+    <div class="sliderOverlay">
+      <h2>Handmade. Rusted. Real.</h2>
+      <p>Leather & steel crafted by hand. Every piece is unique.</p>
+
+      <a href="home.html" class="sliderBtn">
+        View My WebSite
+      </a>
+    </div>
+
+  </section>
+
+  <!-- SLIDER SCRIPT -->
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let index = 0;
+
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 4000);
+  </script>
+
+</body>
+</html>

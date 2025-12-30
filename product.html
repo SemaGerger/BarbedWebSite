@@ -1,0 +1,44 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Thorny Hands Craft</title>
+
+    <link rel="stylesheet" href="css/product.css" />
+    <link rel="stylesheet" href="css/iframe.css" />
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <iframe src="partials/navbar.html" class="navbarFrame" scrolling="no"></iframe>
+
+    <!-- CATEGORY FILTER -->
+    <nav class="categoryBar">
+      <button class="catBtn active" data-filter="all">All</button>
+      <button class="catBtn" data-filter="necklace">Necklaces</button>
+      <button class="catBtn" data-filter="wallet">Wallet</button>
+      <button class="catBtn" data-filter="steel">Steel</button>
+      <button class="catBtn" data-filter="gothic">Gothic</button>
+      <button class="catBtn" data-filter="bagsPurses">Bags & Purses</button>
+      <button class="catBtn" data-filter="rings">Rings</button>
+      <button class="catBtn" data-filter="belts">Belts</button>
+      
+    </nav>
+
+    <!-- JS burayı dolduracak -->
+    <main class="productGrid" id="productGrid"></main>
+  
+
+    <!-- FOOTER -->
+    <iframe src="partials/footer.html" class="footerFrame" scrolling="no"></iframe>
+    
+    
+
+<script src="data/utils.js"></script>
+<script src="data/products.js"></script>
+<script src="js/product-render.js"></script>
+
+
+  </body>
+  </html>

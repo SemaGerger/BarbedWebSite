@@ -1,0 +1,32 @@
+/* ===========================
+   NAVBAR
+   =========================== */
+
+.navbarFrame {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 64px;
+  border: none;
+  z-index: 1000;
+   border: 1px dashed #5e5555;
+}
+
+body {
+  padding-top: 64px;
+}
+
+.footerFrame {
+  position: relative;
+  top: 0;
+  left: 0;
+ 
+
+  width: 100%;
+  height: 64px;
+  border: none;
+  z-index: 1000;
+
+}
