@@ -1,0 +1,110 @@
+.mainHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: transparent;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  transition: var(--transition-smooth);
+  mix-blend-mode: difference;
+}
+
+.navBar {
+  width: min(1200px, 92vw);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-size: 1.15rem;
+  font-family: var(--font-serif);
+  color: #ffffff !important;
+}
+
+.navBrand img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  transition: transform 0.8s ease;
+  filter: brightness(0) invert(1); /* Make the brand logo solid white so it inverts to black perfectly */
+}
+
+.navBrand:hover img {
+  transform: rotate(180deg);
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #ffffff !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  opacity: 1;
+  position: relative;
+  padding: 6px 0;
+  transition: var(--transition-fast);
+}
+
+.navLinks a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--fg-primary);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.navLinks a:hover {
+  opacity: 1;
+}
+
+.navLinks a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.activeLink {
+  opacity: 1 !important;
+}
+
+.activeLink::after {
+  transform: scaleX(1) !important;
+  transform-origin: left !important;
+}
+
+/* Mobile responsive navigation scaling */
+@media (max-width: 600px) {
+  .navBar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+    gap: 10px;
+  }
+  .mainHeader {
+    height: auto;
+  }
+  .navLinks {
+    gap: 20px;
+  }
+}
